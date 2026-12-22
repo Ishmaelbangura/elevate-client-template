@@ -193,15 +193,49 @@ nav a {
   }
 }
 
+
 /* CONTACT */
 .contact {
-  padding: 100px 10%;
-  background: #e9eae5;
+  padding: 110px 10%;
+  background: #202522;
+  color: #ffffff;
+}
+
+.contact .eyebrow {
+  color: #b9c0ba;
+}
+
+.contact h2 {
+  font-size: clamp(38px, 5vw, 58px);
+  letter-spacing: -2px;
+  line-height: 1.1;
+  max-width: 650px;
+  margin-bottom: 20px;
 }
 
 .contact p {
-  margin-bottom: 25px;
+  color: #c5c9c5;
+  font-size: 17px;
+  margin-bottom: 30px;
+  max-width: 500px;
 }
+
+.contact .button {
+  background: #f5f5f2;
+  color: #202522;
+  transition: background 0.2s ease;
+}
+
+.contact .button:hover {
+  background: #dedfd9;
+}
+
+@media (max-width: 768px) {
+  .contact {
+    padding: 80px 7%;
+  }
+}
+
 
 /* FOOTER */
 footer {
