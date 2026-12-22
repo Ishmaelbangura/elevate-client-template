@@ -161,13 +161,36 @@ nav a {
 
 
 
+
 /* ABOUT */
 .about {
-  padding: 100px 10%;
+  padding: 120px 10%;
+  background: #f5f5f2;
+}
+
+.about .eyebrow {
+  color: #777;
+}
+
+.about h2 {
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.1;
+  letter-spacing: -2px;
+  max-width: 650px;
+  margin-bottom: 25px;
 }
 
 .about p:last-child {
-  max-width: 650px;
+  max-width: 620px;
+  color: #666;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .about {
+    padding: 80px 7%;
+  }
 }
 
 /* CONTACT */
